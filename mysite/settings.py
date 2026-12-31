@@ -20,7 +20,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # See https://docs.djangoproject.com/en/1.10/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = '6q4c*6t+9sab_2c3wh-@j1nsatw5ytd%fo762di0i0@7%u-)m@'
+SECRET_KEY = '...'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -32,9 +32,9 @@ MAILER_EMAIL_BACKEND = EMAIL_BACKEND
 EMAIL_USE_TLS = True
 EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
-EMAIL_HOST_USER = 'icp95.project@gmail.com'
-EMAIL_HOST_PASSWORD = 'ostadnowzari'
-SERVER_EMAIL = 'icp95.project@gmail.com'
+EMAIL_HOST_USER = '...'
+EMAIL_HOST_PASSWORD = '...'
+SERVER_EMAIL = '...'
 
 # Application definition
 
